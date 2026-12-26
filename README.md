@@ -1,4 +1,4 @@
-# Hi, I'm Tran Thai Thinh
+﻿# Hi, I'm Tran Thai Thinh
 
 **Software Engineer (.NET & React)** · Software Engineering student at **FPT University Ho Chi Minh City** (2022 – 2026).
 
@@ -75,8 +75,7 @@ I enjoy building practical, maintainable web and mobile applications, collaborat
 ### Connect
 
 <p>
-  <a href="mailto:thinhttse182004@fpt.edu.vn"><img src="https://img.shields.io/badge/Email-thinhttse182004%40fpt.edu.vn-1e293b?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:thinhtt2412@gmail.com"><img src="https://img.shields.io/badge/Email-thinhtt2412%40gmail.com-1e293b?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://thinhtran2412.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-Website-1e293b?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.hackerrank.com/profile/Thaithinh03456"><img src="https://img.shields.io/badge/HackerRank-Profile-1e293b?style=flat-square&logo=hackerrank&logoColor=2EC866" alt="HackerRank" /></a>
-  <a href="https://zalo.me/0338606577"><img src="https://img.shields.io/badge/Zalo-0338606577-1e293b?style=flat-square" alt="Zalo" /></a>
+  <a href="https://zalo.me/0348064033"><img src="https://img.shields.io/badge/Zalo-0348064033-1e293b?style=flat-square" alt="Zalo" /></a>
 </p>
