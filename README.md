@@ -8,12 +8,12 @@ I enjoy building practical, maintainable web and mobile applications, collaborat
 
 ### Featured Projects
 
-| Project | Role & Overview | Core Stack |
-| :--- | :--- | :--- |
-| **V-Eval** *(Capstone)* | Adaptive exam & learning platform featuring a centralized API Gateway, prerequisite-based study roadmap, automated PDF exam/textbook import, and VietQR tuition checkout. | `.NET 9`, `YARP`, `gRPC`, `PostgreSQL`, `React`, `PayOS` |
-| **ShootMatch** | Web & mobile marketplace connecting clients with photographers through swipe matching, multi-method sign-in, real-time chat, and booking management. | `ASP.NET Core`, `REST`, `GraphQL`, `SignalR`, `React Native (Expo)`, `TypeScript`, `Docker` |
-| **BloodLine DNA** | Web platform for DNA test registration, staff shift scheduling, sample tracking, real-time status notifications, and customer result lookup. | `ASP.NET Core`, `React`, `SQL Server`, `SignalR`, `JWT`, `Google OAuth` |
-| **Laboratory Management** *(OJT)* | Healthcare web system developed in an OJT team for lab test management, specimen tracking, and result reporting. | `ASP.NET Core`, `React`, `SQL Server / PostgreSQL`, `Docker`, `Nginx` |
+| Project | Role & Overview | Core Stack | Repository / Org |
+| :--- | :--- | :--- | :--- |
+| [**V-Eval**](https://github.com/Capstone-OG) *(Capstone)* | Adaptive exam & learning platform featuring a centralized API Gateway, prerequisite-based study roadmap, automated PDF exam/textbook import, and VietQR tuition checkout. | `.NET 9`, `YARP`, `gRPC`, `PostgreSQL`, `React`, `PayOS` | [Capstone-OG](https://github.com/Capstone-OG) |
+| [**ShootMatch**](https://github.com/ThinhTran2412/EXE_201) | Web & mobile marketplace connecting clients with photographers through swipe matching, multi-method sign-in, real-time chat, and booking management. | `ASP.NET Core`, `REST`, `GraphQL`, `SignalR`, `React Native (Expo)`, `TypeScript`, `Docker` | [ThinhTran2412/EXE_201](https://github.com/ThinhTran2412/EXE_201) |
+| [**BloodLine DNA**](https://github.com/ThinhTTSE182004/Bloodline_DNA) | Web platform for DNA test registration, staff shift scheduling, sample tracking, real-time status notifications, and customer result lookup. | `ASP.NET Core`, `React`, `SQL Server`, `SignalR`, `JWT`, `Google OAuth` | [ThinhTTSE182004/Bloodline_DNA](https://github.com/ThinhTTSE182004/Bloodline_DNA) |
+| [**Laboratory Management**](https://github.com/OJT-Laboratory-Project) *(OJT)* | Healthcare web system developed in an OJT team at FPT Software for lab test management, specimen tracking, and result reporting. | `ASP.NET Core`, `React`, `SQL Server / PostgreSQL`, `Docker`, `Nginx` | [OJT-Laboratory-Project](https://github.com/OJT-Laboratory-Project) |
 
 ---
 
